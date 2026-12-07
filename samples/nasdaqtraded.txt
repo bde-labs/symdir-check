@@ -1,0 +1,22 @@
+Nasdaq Traded|Symbol|Security Name|Listing Exchange|Market Category|ETF|Round Lot Size|Test Issue|Financial Status|CQS Symbol|NASDAQ Symbol|NextShares
+Y|QZAA|Qzaa Widgets Inc. Common Stock|Q|Q|N|100|N|N||QZAA|N
+Y|QZAB|Qzab Pumps Corp. Class A Common Stock|Q|G|N|100|N|N||QZAB|N
+Y|QZAC|Qzac Growth ETF|Q|G|Y|100|N|N||QZAC|N
+Y|QZAD|Qzad Labs Inc. Common Stock|Q|S|N|100|N|D||QZAD|N
+Y|QZAE|Qzae Holdings Ltd. Ordinary Shares|Q|S|N|40|N|E||QZAE|N
+Y|QZAF|Qzaf Bancorp Common Stock|Q|Q|N|100|N|N||QZAF|N
+Y|QZAG|Qzag Rail Inc. Common Stock|Q|Q|N|10|N|H||QZAG|N
+Y|QZAH|Qzah Income ETF|Q|G|Y|100|N|N||QZAH|N
+Y|QZAI|Qzai Foods Inc. Common Stock|Q|S|N|100|N|N||QZAI|N
+Y|QZAJ.W|Qzaj Acquisition Corp. Warrant|Q|S|N|100|N|N||QZAJ.W|N
+Y|QZB|Qzb Realty Corp. Common Stock|N| |N|100|N||QZB|QZB|N
+Y|QZB$D|Qzb Realty Corp. 6.5% Series D Preferred Stock|N| |N|100|N||QZBpD|QZB-D|N
+Y|QZC.U|Qzc Capital Corp. Units|N| |N|100|N||QZC.U|QZC=|N
+Y|QZC.W|Qzc Capital Corp. Warrants|N| |N|100|N||QZC.WS|QZC+|N
+Y|QZD.R|Qzd Partners Rights|A| |N|100|N||QZDr|QZD^|N
+Y|QZE.A|Qze Mutual Corp. Class A Common Stock|N| |N|100|N||QZE.A|QZE.A|N
+Y|QZF|Qzf Short Bond ETF|P| |Y|100|N||QZF|QZF|N
+Y|QZG|Qzg Equal Weight ETF|Z| |Y|100|N||QZG|QZG|N
+Y|QZH|Qzh Steel Inc. Common Stock|V| |N|40|N||QZH|QZH|N
+Y|QZI.A|Qzi Insurance Co. Class A|N| |N|1|N||QZI.A|QZI.A|N
+File Creation Time: 1204202603:02|||||
