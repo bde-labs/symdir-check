@@ -1,0 +1,12 @@
+Symbol|Security Name|Market Category|Test Issue|Financial Status|Round Lot Size|ETF|NextShares
+QZAA|Qzaa Widgets Inc. Common Stock|Q|N|N|100|N|N
+QZAB|Qzab Pumps Corp. Class A Common Stock|G|N|N|100|N|N
+QZAC|Qzac Growth ETF|G|N|N|100|Y|N
+QZAD|Qzad Labs Inc. Common Stock|S|N|D|100|N|N
+QZAE|Qzae Holdings Ltd. Ordinary Shares|S|N|E|40|N|N
+QZAF|Qzaf Bancorp Common Stock|Q|N|N|100|N|N
+QZAG|Qzag Rail Inc. Common Stock|Q|N|H|10|N|N
+QZAH|Qzah Income ETF|G|N|N|100|Y|N
+QZAI|Qzai Foods Inc. Common Stock|S|N|N|100|N|N
+QZAJ.W|Qzaj Acquisition Corp. Warrant|S|N|N|100|N|N
+File Creation Time: 1204202603:02|||||||

@@ -1,0 +1,12 @@
+ACT Symbol|Security Name|Exchange|CQS Symbol|ETF|Round Lot Size|Test Issue|NASDAQ Symbol
+QZB|Qzb Realty Corp. Common Stock|N|QZB|N|100|N|QZB
+QZB$D|Qzb Realty Corp. 6.5% Series D Preferred Stock|N|QZBpD|N|100|N|QZB-D
+QZC.U|Qzc Capital Corp. Units|N|QZC.U|N|100|N|QZC=
+QZC.W|Qzc Capital Corp. Warrants|N|QZC.WS|N|100|N|QZC+
+QZD.R|Qzd Partners Rights|A|QZDr|N|100|N|QZD^
+QZE.A|Qze Mutual Corp. Class A Common Stock|N|QZE.A|N|100|N|QZE.A
+QZF|Qzf Short Bond ETF|P|QZF|Y|100|N|QZF
+QZG|Qzg Equal Weight ETF|Z|QZG|Y|100|N|QZG
+QZH|Qzh Steel Inc. Common Stock|V|QZH|N|40|N|QZH
+QZI.A|Qzi Insurance Co. Class A|N|QZI.A|N|1|N|QZI.A
+File Creation Time: 1204202603:02||||||
